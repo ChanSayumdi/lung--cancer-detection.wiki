@@ -1,3 +1,3 @@
-Welcome to the lung--cancer-detection wiki!
+## Welcome to the lung--cancer-detection wiki!
 
-Install Anaconda
+### Install Anaconda
